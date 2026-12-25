@@ -1,0 +1,43 @@
+# S44Bot 配置 · v1.0
+# 改完保存，1 秒内自动生效（不用重启服务端）
+# 单位：距离/半径 = cm，速度 = cm/s，时间 = 秒
+
+# 🔴 总开关：0 = 只跑能力探针（默认，零副作用）；1 = 开始生成 bot
+enabled=0
+
+# 每次换图后是否跑一次能力探针（强烈建议保持 1）
+probe=1
+
+# 生成自检：1 = 生成一个兵验证 E1/E2 后立刻销毁（跑一次即自动跳过，换图重置）
+# ⚠ 这是唯一会真的 spawn 的开关，默认 0
+selftest=0
+
+# 同屏数量（4 核建议 6~8，压测不超过 16）
+count=6
+
+# 活动半径：小图 2500~4000，大图可 8000
+radius=2500
+
+# 奔跑 / 行走速度（每 tick 写入 CharacterMovement.MaxWalkSpeed）
+sprint=600
+walk=350
+
+# 交战
+fire_range=4000
+engage_range=12000
+burst=0.8
+fire_gap=1.4
+
+# 死亡到复活（秒）
+respawn=3.0
+
+# 巡逻时每 tick 随机起跳概率（0.02 ≈ 每 10 秒一次）
+jump_chance=0.02
+
+# 生成的士兵类。🔴 必须与地图阵营匹配
+cls=/Game/PostScriptum/Soldiers/GER/Fallschirmjager/BP_PS_GER_Fallschirmjager_K98.BP_PS_GER_Fallschirmjager_K98_C
+# 不确定阵营时先试通用基类：
+# cls=/Game/Blueprints/Soldiers/BP_MutableSoldier.BP_MutableSoldier_C
+
+# 控制器类（失败会自动退到 /Script/AIModule.AIController）
+ctrl_cls=/Script/Squad.SQAIController

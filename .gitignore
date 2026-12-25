@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local logs and backups
+*.log
+*.bak
+*.bak_*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
