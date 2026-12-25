@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 在**任意游戏模式**下生成会 **移动 / 避障 / 奔跑 / 跳跃 / 开枪 / 复活** 的 AI 士兵。
-UE4SS Lua 插件，独立于 `S44Bridge`（不碰它的单槽通道），装/卸都是一条命令。
+UE4SS Lua 插件。
 
 > **v1.0.0 · 2026-11-11**
 > 默认 `enabled=0`：安装后先运行只读能力探针，不会生成任何 AI 士兵。
